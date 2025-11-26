@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Lists</title>
+</head>
+<body>
+<ul>
+    <li><strong>Frontend</strong></li><br>
+    <ul>
+        <li>html</li>
+        <li>css</li>
+        <ul>
+            <li>onsubmit attribute</li>
+            <li>onclick attribute</li>
+        </ul>
+        <li>Javascript</li>
+    </ul><br>
+    <li><strong>Library/Framework</strong></li><br>
+    <ul>
+        <li>ReactJS</li>
+        <ul>
+            <li>Hoisting</li>
+            <li>props</li>
+        </ul>
+    </ul>
+</ul><hr>
+<ol>
+    <li>Subjects</li>
+    <ol>
+        <li>Mathematics</li>
+        <li>Science</li>
+        <li>Literature</li>
+    </ol>
+    <li>Programming language</li>
+    <ol>
+        <li>C</li>
+        <li>Java</li>
+        <li>Python</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+    </ol>
+    <li>Computer science concepts</li>
+    <ol>
+        <li>Data structures</li>
+        <li>Algorithms</li>
+        <li>Operating systems</li>
+        <li>Database management</li>
+        <li>Networking</li>
+    </ol>
+    <li>Web technologies</li>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <ol>
+            <li>React</li>
+            <li>Angular</li>
+            <li>Vue</li>
+        </ol>
+        <li>Bootsrap</li>
+    </ol>
+</ol>
+</body>
+</html>
